@@ -32,6 +32,17 @@ pnpm test         # 时间轴 / 排版 / A-B 循环 / 曲库配置的单测
 pnpm demo:audio   # 重新合成 demo 音轨（需要 ffmpeg + libmp3lame）
 ```
 
+### Windows 一键启动
+
+发布包解压后双击 `start-windows.bat`：脚本会检查 Node.js（≥ 20.9）与 pnpm，首次运行自动安装依赖并构建，然后以生产模式在 3000 端口启动并打开浏览器。
+
+```bat
+start-windows.bat            :: 首次运行自动安装 + 构建 + 启动
+start-windows.bat rebuild    :: 强制重新构建后再启动
+```
+
+详细步骤与常见问题见 [DEPLOY-WINDOWS.md](./DEPLOY-WINDOWS.md)。
+
 ## 已实现功能
 
 | 需求 | 实现 |

@@ -158,3 +158,6 @@ vite.config.ts.timestamp-*
 
 # demo 音频合成脚本的临时目录
 .tmp-audio/
+
+# 发布包产物
+songcoach-deploy.zip
